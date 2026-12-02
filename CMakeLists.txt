@@ -1,9 +1,9 @@
 cmake_minimum_required(VERSION 3.28)
 
 project(
-  cxx_cmake_template
+  cxx_starter_template
   VERSION 0.1.0
-  DESCRIPTION "CXX CMake Template"
+  DESCRIPTION "C++ Starter Template"
   LANGUAGES C CXX)
 
 set(CMAKE_CXX_STANDARD 23)
