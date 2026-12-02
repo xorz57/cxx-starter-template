@@ -4,7 +4,7 @@ project(
   cxx_cmake_template
   VERSION 0.1.0
   DESCRIPTION "CXX CMake Template"
-  LANGUAGES CXX)
+  LANGUAGES C CXX)
 
 set(CMAKE_CXX_STANDARD 23)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
