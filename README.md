@@ -1,4 +1,4 @@
-# Minimal C++ Project Template
+# C++ Starter Template
 
 A minimal template for C++ projects built with CMake.
 
